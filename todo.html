@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        *{
+            padding: 0;
+            margin:0;
+        }
+         body{
+            background-color: #f8f9fa;
+            color:#333333;
+
+        }
+        label{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: #495057;
+            padding:5px;
+            font-size: large;
+        }
+       
+        input{
+            background-color: #ffffff;
+            color:#212529;
+            margin:5px;
+            padding: 5px;
+              border:solid;
+            border-radius:7%;
+            font-size: medium;
+        }
+        button{
+            background-color: #007bff;
+            color:#ffffff;
+            margin:5px;
+            padding: 5px;
+            border:1px solid white;
+            border-radius:10%;
+            font-size: medium;
+        }
+        button:hover{
+            background-color: #0056b3;
+            color:#ffffff;
+        }
+        ul li{
+            background-color: #d4edda;
+            color:#155724 
+        }
+        li{
+            padding:5px;
+        }
+        div{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height:100vh;
+        }
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+       <label for="input">Enter the task</label>
+        <input id="input" type="text">
+        <button id="button">submit</button>
+        <ul id="list">
+            
+        </ul>
+    </div>
+</body>
+<script>
+    const button = document.getElementById("button");
+    button.addEventListener("click", addContent);
+
+    function addContent() {
+        const inputElement = document.getElementById("input");
+        const inputValue = inputElement.value.trim();  // Remove extra spaces
+        const list = document.getElementById("list");
+
+        if (inputValue === "") {
+            alert("Enter a task first!");
+            return;
+        }
+
+        const li = document.createElement("li");
+        li.innerText = inputValue;
+        list.appendChild(li);
+
+        inputElement.value = "";  // Clear input after adding
+    }
+</script>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root">
+        <p>Lorem ipsum dolor sit amet consectur</p>
+    </div>
+    <button>submit</button>
+    <script>
+        document.querySelector('p').addEventListener("click",function(){
+                document.querySelector("body").style.backgroundColor="green";
+        });
+        document.querySelector('p').addEventListener("mouseover",ms);
+        function ms(){
+                document.querySelector("p").innerHTML="hello";
+        };
+        document.querySelector("button").addEventListener("click",function(){
+            document.querySelector("p").removeEventListener("mouseover",ms);
+        });
+        window.addEventListener("resize",setText);
+        function setText()
+        {
+            document.querySelector("button").innerHTML="window";
+        }
+    </script>
+</body>
+</html>

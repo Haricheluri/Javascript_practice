@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" onchange="upperCase()">
+    <div id="root">
+        <h1>javascript event</h1>
+        <button onclick="changeBackgroundColor()">submit</button>
+    </div>
+    <div style="width:200px;height:200px;border: 1px solid black" id="wel">
+        welcome
+    </div>
+
+    <script>
+        function changeBackgroundColor(){
+             document.querySelector('body').style.backgroundColor="green";
+        }
+document.getElementById("wel").onmouseover = changetext;
+document.getElementById("wel").onmouseout = reverttext;
+function changetext(){
+    document.getElementById("wel").innerHTML="thank you";
+}
+function reverttext(){
+    document.getElementById("wel").innerHTML="welcome";
+}
+function upperCase(){
+    const s=document.querySelector("input");
+    s.value=s.value.toUpperCase();
+}
+    </script>
+</body>
+</html>

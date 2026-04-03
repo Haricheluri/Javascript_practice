@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root">
+        <h1 class="head">hello</h1>
+        <p class="head">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium, odio voluptas voluptatem culpa distinctio velit repudiandae provident a ratione harum nobis sit perspiciatis ipsam corporis exercitationem voluptate architecto, optio accusamus.</p>
+    </div>
+    <script>
+        const node=document.getElementById("root");
+        console.log(node);
+        const p=document.getElementsByTagName("p");
+        console.log(p);
+        const h=document.getElementsByClassName("head");
+        console.log(h);
+        const k=document.querySelector(".head");//first match
+        console.log(k);
+        const m=document.querySelectorAll(".head");//all matches
+        console.log(m);
+    </script>
+
+</body>
+</html>
